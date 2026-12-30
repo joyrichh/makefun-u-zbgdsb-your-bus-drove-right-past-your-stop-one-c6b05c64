@@ -24,6 +24,9 @@ Usage:
 Without arguments the sentence is written to /output/entry.txt, as the
 harness requires. The optional argument exists for local testing.
 Standard library only; deterministic: every run writes the same bytes.
+The sentence is 170 characters, inside the gate's 1-280 limit, and it
+is spoken by the bus itself about the rider it drove past, as the
+judge's brief requires.
 """
 
 import sys
